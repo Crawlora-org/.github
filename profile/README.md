@@ -31,9 +31,9 @@ curl -sS \
 
 | Surface | Current release | Coverage |
 | --- | --- | --- |
-| Public SDK releases | `v1.53.0` (Go, TypeScript, Python, Ruby, Java, PHP); `v1.50.0` (Rust) | 5,451 generated operations in the six established SDKs; 4,140 in Rust |
-| MCP catalog | [`crawlora-mcp@1.17.21`](https://www.npmjs.com/package/crawlora-mcp) | 5,364 tools across 575 catalog groups |
-| Agent Skills | [`crawlora-skills@1.24.35`](https://github.com/Crawlora-org/crawlora-skills) | 177 installable skills, including 139 bundled skills and focused workflows for creator/sports, business identity, job comparisons, pet care, supply chains, product histories, dataset-only AI-readiness snapshots, GoodRx health information, beginner-friendly football match analysis, Reddit sentiment, Reverb used-gear price history, and BBB Scam Tracker patterns |
+| Public SDK releases | `v1.53.2` (Go, TypeScript, Python, Ruby, Java, PHP); `v1.50.0` (Rust) | 5,460 generated operations in the six established SDKs; 4,140 in Rust |
+| MCP catalog | [`crawlora-mcp@1.17.23`](https://www.npmjs.com/package/crawlora-mcp) | 5,373 tools across 575 catalog groups |
+| Agent Skills | [`crawlora-skills@1.24.37`](https://github.com/Crawlora-org/crawlora-skills) | 177 installable skills, including 139 bundled skills and focused workflows for creator/sports, business identity, job comparisons, pet care, supply chains, product histories, dataset-only AI-readiness snapshots, GoodRx health information, beginner-friendly football match analysis, Reddit sentiment, Reverb used-gear price history, and BBB Scam Tracker patterns |
 | OpenClaw | [`crawlora-openclaw-skill@1.3.2`](https://github.com/Crawlora-org/crawlora-openclaw-skill) | Hosted-MCP skill plus native tool plugin |
 | n8n | [`n8n-nodes-crawlora@0.10.0`](https://www.npmjs.com/package/n8n-nodes-crawlora) | 266 curated operations across 26 resources |
 
@@ -89,8 +89,8 @@ for runnable calls and response formats.
 ## General SDKs
 
 Stable SDKs are available in seven languages — Go, TypeScript/JavaScript, Python,
-Ruby, Java, PHP, and Rust. The six established SDKs cover 4,769 generated
-operations in `v1.53.0`; Rust remains on `v1.50.0` with 4,140 operations. SDKs include
+Ruby, Java, PHP, and Rust. The six established SDKs cover 5,460 generated
+operations in `v1.53.2`; Rust remains on `v1.50.0` with 4,140 operations. SDKs include
 API-key authentication, base URL overrides, retries, per-request options, grouped endpoint access,
 generated typed endpoint helpers, typed dynamic operation calls, pagination,
 operation reference docs, usage recipes, and CI-backed release checks. See each
@@ -98,12 +98,12 @@ repository README for language-specific details.
 
 | Language | Repository | Current release |
 | --- | --- | --- |
-| Go | [`crawlora-go-sdk`](https://github.com/Crawlora-org/crawlora-go-sdk) | `latest` for current SDK version `v1.53.0` |
-| TypeScript / JavaScript | [`crawlora-typescript-sdk`](https://github.com/Crawlora-org/crawlora-typescript-sdk) | `latest` for current SDK version `v1.53.0` / `@crawlora-org/sdk@1.53.0` on npm |
+| Go | [`crawlora-go-sdk`](https://github.com/Crawlora-org/crawlora-go-sdk) | `latest` for current SDK version `v1.53.2` |
+| TypeScript / JavaScript | [`crawlora-typescript-sdk`](https://github.com/Crawlora-org/crawlora-typescript-sdk) | `latest` for current SDK version `v1.53.2` / `@crawlora-org/sdk@1.53.2` on npm |
 | Python | [`crawlora-python-sdk`](https://github.com/Crawlora-org/crawlora-python-sdk) | [`crawlora`](https://pypi.org/project/crawlora/) on PyPI (`pip install crawlora`) |
-| Ruby | [`crawlora-ruby-sdk`](https://github.com/Crawlora-org/crawlora-ruby-sdk) | `v1.53.0` / `latest` — gem [`crawlora`](https://rubygems.org/gems/crawlora) on RubyGems (and GitHub Packages) |
-| Java / JVM | [`crawlora-java-sdk`](https://github.com/Crawlora-org/crawlora-java-sdk) | SDK source `v1.53.0` / 5,451 operations; Maven Central currently serves `1.51.0`; `1.53.0` publication is pending |
-| PHP | [`crawlora-php-sdk`](https://github.com/Crawlora-org/crawlora-php-sdk) | `v1.53.0` — [`crawlora/sdk`](https://packagist.org/packages/crawlora/sdk) on Packagist (`^1.53`) |
+| Ruby | [`crawlora-ruby-sdk`](https://github.com/Crawlora-org/crawlora-ruby-sdk) | `v1.53.2` / `latest` — gem [`crawlora`](https://rubygems.org/gems/crawlora) on RubyGems (and GitHub Packages) |
+| Java / JVM | [`crawlora-java-sdk`](https://github.com/Crawlora-org/crawlora-java-sdk) | SDK source `v1.53.2` / 5,460 operations; Maven Central currently serves `1.51.0`; `1.53.2` publication is pending |
+| PHP | [`crawlora-php-sdk`](https://github.com/Crawlora-org/crawlora-php-sdk) | `v1.53.2` — [`crawlora/sdk`](https://packagist.org/packages/crawlora/sdk) on Packagist (`^1.53`) |
 | Rust | [`crawlora-rust-sdk`](https://github.com/Crawlora-org/crawlora-rust-sdk) | `v1.50.0` — [`crawlora`](https://crates.io/crates/crawlora) on crates.io |
 
 Install:
@@ -115,9 +115,9 @@ pip install crawlora
 cargo add crawlora@1.50.0
 ```
 
-The six SDK repositories are aligned at `v1.53.0`; Java Maven Central currently
-serves `1.51.0` pending publication of 1.53.0. Pin
-`@crawlora-org/sdk@1.53.0` for TypeScript; Rust users can pin
+The six SDK repositories are aligned at `v1.53.2`; Java Maven Central currently
+serves `1.51.0` pending publication of 1.53.2. Pin
+`@crawlora-org/sdk@1.53.2` for TypeScript; Rust users can pin
 `crawlora = "1.50.0"` in `Cargo.toml`.
 
 The Ruby, Java, and PHP SDKs carry the same generated contract and client
@@ -157,20 +157,20 @@ type stubs for endpoint groups, keyword parameters, and typed dynamic operation
 calls.
 
 TypeScript is published to npmjs and mirrored to GitHub Packages as
-`@crawlora-org/sdk`. Python is published to PyPI as `crawlora` (a `1.53.0` stable release — install with `pip install crawlora`).
+`@crawlora-org/sdk`. Python is published to PyPI as `crawlora` (a `1.53.2` stable release — install with `pip install crawlora`).
 
 ## Integrations
 
 Crawlora also ships ready-made integrations for AI agents, the Model Context
 Protocol (MCP), and no-code automation platforms. The hosted MCP server at
 `https://mcp.crawlora.net/mcp` is the hosted endpoint. The `crawlora-mcp` package
-catalog contains 5,364 tools across 575 groups using stable `family.action` names.
+catalog contains 5,373 tools across 575 groups using stable `family.action` names.
 
 | Integration | Repository | What it is |
 | --- | --- | --- |
-| MCP server | [`crawlora-mcp`](https://github.com/Crawlora-org/crawlora-mcp) | Version `1.17.21`. The package and local stdio catalog contains 5,364 tools across 575 groups; the hosted endpoint is `https://mcp.crawlora.net/mcp`. |
-| Agent Skills | [`crawlora-skills`](https://github.com/Crawlora-org/crawlora-skills) | Version `1.24.35`. 177 installable skills, including 139 bundled installable [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) (`SKILL.md` packages) plus per-platform skills that teach any coding agent — Claude Code, Codex, Cursor, Copilot — how to fetch structured web data over the REST API. Recent additions include creator/sports research, app releases, job comparisons, company identity, pet-provider shortlists, supply-chain concentration, podcasts, patents, SEC evidence, dataset-only AI-readiness snapshots, GoodRx health information, beginner-friendly football match analysis, Reddit sentiment, Reverb used-gear price history, and BBB Scam Tracker patterns. No MCP setup required. Also ships Claude Code, Codex, and Cursor plugin packages. |
-| OpenClaw | [`crawlora-openclaw-skill`](https://github.com/Crawlora-org/crawlora-openclaw-skill) | Version `1.3.1`. ClawHub MCP skill plus a native tool plugin for the [OpenClaw](https://github.com/openclaw/openclaw) personal AI agent. |
+| MCP server | [`crawlora-mcp`](https://github.com/Crawlora-org/crawlora-mcp) | Version `1.17.23`. The package and local stdio catalog contains 5,373 tools across 575 groups; the hosted endpoint is `https://mcp.crawlora.net/mcp`. |
+| Agent Skills | [`crawlora-skills`](https://github.com/Crawlora-org/crawlora-skills) | Version `1.24.37`. 177 installable skills, including 139 bundled installable [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) (`SKILL.md` packages) plus per-platform skills that teach any coding agent — Claude Code, Codex, Cursor, Copilot — how to fetch structured web data over the REST API. Recent additions include creator/sports research, app releases, job comparisons, company identity, pet-provider shortlists, supply-chain concentration, podcasts, patents, SEC evidence, dataset-only AI-readiness snapshots, GoodRx health information, beginner-friendly football match analysis, Reddit sentiment, Reverb used-gear price history, and BBB Scam Tracker patterns. No MCP setup required. Also ships Claude Code, Codex, and Cursor plugin packages. |
+| OpenClaw | [`crawlora-openclaw-skill`](https://github.com/Crawlora-org/crawlora-openclaw-skill) | Version `1.3.2`. ClawHub MCP skill plus a native tool plugin for the [OpenClaw](https://github.com/openclaw/openclaw) personal AI agent. |
 | Zapier | [`zapier-crawlora`](https://github.com/Crawlora-org/zapier-crawlora) | Zapier integration with Get Page Content, Web Search, and Find Website Contacts actions for no-code Zaps. |
 | n8n | [`n8n-nodes-crawlora`](https://github.com/Crawlora-org/n8n-nodes-crawlora) | Version `0.10.0`. n8n community node exposing 266 curated operations across 26 resources, generated from the OpenAPI spec and usable as a tool in the n8n AI Agent. |
 | Make | [`make-app-crawlora`](https://github.com/Crawlora-org/make-app-crawlora) | Custom app definition for Make — Get Page Content, Web Search, and Find Website Contacts modules plus a universal "Make an API Call" module. |
