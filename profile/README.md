@@ -34,7 +34,7 @@ curl -sS \
 | Public SDK releases | `v1.53.0` (Go, TypeScript, Python, Ruby, Java, PHP); `v1.50.0` (Rust) | 5,451 generated operations in the six established SDKs; 4,140 in Rust |
 | MCP catalog | [`crawlora-mcp@1.17.21`](https://www.npmjs.com/package/crawlora-mcp) | 5,364 tools across 575 catalog groups |
 | Agent Skills | [`crawlora-skills@1.24.35`](https://github.com/Crawlora-org/crawlora-skills) | 177 installable skills, including 139 bundled skills and focused workflows for creator/sports, business identity, job comparisons, pet care, supply chains, product histories, dataset-only AI-readiness snapshots, GoodRx health information, beginner-friendly football match analysis, Reddit sentiment, Reverb used-gear price history, and BBB Scam Tracker patterns |
-| OpenClaw | [`crawlora-openclaw-skill@1.3.1`](https://github.com/Crawlora-org/crawlora-openclaw-skill) | Hosted-MCP skill plus native tool plugin |
+| OpenClaw | [`crawlora-openclaw-skill@1.3.2`](https://github.com/Crawlora-org/crawlora-openclaw-skill) | Hosted-MCP skill plus native tool plugin |
 | n8n | [`n8n-nodes-crawlora@0.10.0`](https://www.npmjs.com/package/n8n-nodes-crawlora) | 266 curated operations across 26 resources |
 
 The generated SDKs and MCP catalog track the same public API contract. The n8n,
