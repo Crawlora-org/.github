@@ -33,7 +33,7 @@ curl -sS \
 | --- | --- | --- |
 | Public SDKs | `v1.53.7` source across six SDKs; current published packages are Go, TypeScript, Python, Ruby and PHP `v1.53.7`; Maven Central is `1.51.0`; Rust is `v1.50.0` | 5,611 operations in six SDK sources; 4,140 in Rust |
 | MCP catalog | [`crawlora-mcp@1.17.28`](https://www.npmjs.com/package/crawlora-mcp) | 5,524 tools across 576 catalog groups |
-| Agent Skills | [`crawlora-skills@1.24.47`](https://github.com/Crawlora-org/crawlora-skills) | 184 installable skills, including 146 bundled skills; the `crawlora` public-data catalog has 5,333 tools across 571 groups |
+| Agent Skills | [`crawlora-skills@1.24.48`](https://github.com/Crawlora-org/crawlora-skills) | 185 installable skills, including 147 bundled skills; the `crawlora` public-data catalog has 5,333 tools across 571 groups |
 | OpenClaw | [`crawlora-openclaw-skill@1.3.2`](https://github.com/Crawlora-org/crawlora-openclaw-skill) | Hosted-MCP skill plus native tool plugin |
 | n8n | [`n8n-nodes-crawlora@0.10.0`](https://www.npmjs.com/package/n8n-nodes-crawlora) | 266 curated operations across 26 resources |
 
@@ -169,14 +169,14 @@ catalog contains 5,524 tools across 576 groups using stable `family.action` name
 | Integration | Repository | What it is |
 | --- | --- | --- |
 | MCP server | [`crawlora-mcp`](https://github.com/Crawlora-org/crawlora-mcp) | Version `1.17.28`. The package and local stdio catalog contains 5,524 tools across 576 groups; the hosted endpoint is `https://mcp.crawlora.net/mcp`. |
-| Agent Skills | [`crawlora-skills`](https://github.com/Crawlora-org/crawlora-skills) | Version `1.24.47`. 184 installable skills, including 146 bundled installable [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) (`SKILL.md` packages); the public-data catalog contains 5,333 tools across 571 groups. Per-platform skills teach coding agents how to use the REST API. Recent additions include creator/sports research, app releases, job comparisons, company identity, pet-provider shortlists, supply-chain concentration, podcasts, patents, SEC evidence, dataset-only AI-readiness snapshots, GoodRx health information, beginner-friendly football match analysis, Reddit sentiment, Reverb used-gear price history, BBB Scam Tracker patterns, AllRecipes recipe research, ClinicalTrials.gov study research, Modrinth mod compatibility, Lichess game research, SpotHero parking comparisons, Kick streamer research, and Pokémon TCG metagame research. No MCP setup required. Also ships Claude Code, Codex, and Cursor plugin packages. |
+| Agent Skills | [`crawlora-skills`](https://github.com/Crawlora-org/crawlora-skills) | Version `1.24.48`. 185 installable skills, including 147 bundled installable [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) (`SKILL.md` packages); the public-data catalog contains 5,333 tools across 571 groups. Per-platform skills teach coding agents how to use the REST API. Recent additions include creator/sports research, app releases, job comparisons, company identity, pet-provider shortlists, supply-chain concentration, podcasts, patents, SEC evidence, dataset-only AI-readiness snapshots, GoodRx health information, beginner-friendly football match analysis, Reddit sentiment, Reverb used-gear price history, BBB Scam Tracker patterns, AllRecipes recipe research, ClinicalTrials.gov study research, Modrinth mod compatibility, Lichess game research, SpotHero parking comparisons, Kick streamer research, Pokémon TCG metagame research, and Wattpad story research. No MCP setup required. Also ships Claude Code, Codex, and Cursor plugin packages. |
 | OpenClaw | [`crawlora-openclaw-skill`](https://github.com/Crawlora-org/crawlora-openclaw-skill) | Version `1.3.2`. ClawHub MCP skill plus a native tool plugin for the [OpenClaw](https://github.com/openclaw/openclaw) personal AI agent. |
 | Zapier | [`zapier-crawlora`](https://github.com/Crawlora-org/zapier-crawlora) | Zapier integration with Get Page Content, Web Search, and Find Website Contacts actions for no-code Zaps. |
 | n8n | [`n8n-nodes-crawlora`](https://github.com/Crawlora-org/n8n-nodes-crawlora) | Version `0.10.0`. n8n community node exposing 266 curated operations across 26 resources, generated from the OpenAPI spec and usable as a tool in the n8n AI Agent. |
 | Make | [`make-app-crawlora`](https://github.com/Crawlora-org/make-app-crawlora) | Custom app definition for Make — Get Page Content, Web Search, and Find Website Contacts modules plus a universal "Make an API Call" module. |
 
 The **Agent Skills** are standalone-REST recipes — an umbrella `crawlora` catalog
-skill plus 181 focused skills, including `local-competitive-landscape`, `earnings-event-research`, `used-car-market-comparison`,
+skill plus 182 focused skills, including `local-competitive-landscape`, `earnings-event-research`, `used-car-market-comparison`,
 `software-vendor-shortlisting`, `restaurant-menu-benchmarking`,
 `retail-assortment-gap-analysis`, `short-term-rental-market-research`, `google-maps-research`,
 `local-business-prospecting`, `influencer-discovery`, `modrinth-research`,
@@ -187,7 +187,7 @@ skill plus 181 focused skills, including `local-competitive-landscape`, `earning
 `startup-acquisition-research`, `housing-market-research`,
 `app-market-opportunity-research`, `chrome-extension-research`,
 `steam-market-opportunity-research`, `crowdfunding-campaign-research`,
-`event-venue-research`, and `hiring-demand-analysis`. Install one (or all) into
+`event-venue-research`, `hiring-demand-analysis`, and `wattpad-story-research`. Install one (or all) into
 any agent with the `skills` CLI, then set your API key:
 
 ```sh
